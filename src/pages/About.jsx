@@ -5,7 +5,7 @@ import Approter from "../routes/Approter";
 const About = () => {
   return (
     <>
-     <Navbar/>
+   
     <div className="bg-gray-50 min-h-screen flex flex-col justify-between font-sans">
       {/* Main Content Section */}
       <div className="max-w-6xl mx-auto px-4 py-12 md:py-20 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">

@@ -1,6 +1,20 @@
 import { FaStar, FaHeart, FaShoppingCart } from "react-icons/fa";
 
-function ProductCard({ image, title, price, badge }) {
+function ProductCard({
+  image,
+  title,
+  price,
+  badge,
+  onAddToCart,
+}) {
+  // Product-ka waxaa loo dirayaa Cart-ka
+  const product = {
+    image,
+    title,
+    price,
+    badge,
+  };
+
   return (
     <div className="bg-white rounded-xl shadow-md overflow-hidden group hover:shadow-2xl transition duration-300">
 
@@ -22,7 +36,7 @@ function ProductCard({ image, title, price, badge }) {
           src={image}
           alt={title}
           className="w-40 h-40 mx-auto object-contain transition duration-300 group-hover:scale-110"
-        /> 
+        />
 
       </div>
 
@@ -35,8 +49,9 @@ function ProductCard({ image, title, price, badge }) {
 
         <p className="text-purple-600 font-bold mt-2">
           {price}
-        </p> 
+        </p>
 
+        {/* Rating */}
         <div className="flex items-center gap-1 text-yellow-400 mt-3">
           <FaStar />
           <FaStar />
@@ -45,12 +60,13 @@ function ProductCard({ image, title, price, badge }) {
           <FaStar />
         </div>
 
-        <button className="mt-5 w-full bg-purple-600 text-white py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-purple-700 transition">
-
+        {/* Add To Cart */}
+        <button
+          onClick={() => onAddToCart(product)}
+          className="mt-5 w-full bg-purple-600 text-white py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-purple-700 transition duration-300"
+        >
           <FaShoppingCart />
-
           Add to Cart
-
         </button>
 
       </div>

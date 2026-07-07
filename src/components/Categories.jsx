@@ -5,7 +5,7 @@ function Categories() {
     {
       id: 1,
       image:
-        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+        "https://i.pinimg.com/736x/a5/50/3c/a5503cf5294eb4cc82805384fdfd4676.jpg",
       title: "Fashion",
       color: "bg-purple-100",
     },
